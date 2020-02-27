@@ -61,4 +61,4 @@ The following functionalities will be needed for the product:
 
 ### Estimate how far you think you could get in your proof of concept in the allotted time.
 
-An extremely basic version of the POC can be implemented with a fixed cities to demonstrate the working of the feature. 
+An basic POC can be implemented with a fixed cities to demonstrate the working of the feature. 
