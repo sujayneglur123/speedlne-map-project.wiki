@@ -12,4 +12,4 @@
 
 * One of the important aspects of writing maintainable code is to write unit, integration, and end-to-end tests. Testing is one of the important parts of software development since it facilitates code refactoring and modification at a later stage.
 * Also, isolation of different components and writing the code using some standard patterns like MVC is also important. This would facilitate change and make testing individual parts of logic independently.
-* Comments and Documentation are also important in making a component 
+* Comments and Documentation are also important in making a component more maintainable. An appropriately commented and documented provides better readability and makes bug fixing easier.
